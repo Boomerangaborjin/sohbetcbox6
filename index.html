@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 25.8.4.2 (Linux)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin: 0.79in }
+		p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
+		pre { font-size: 10pt; font-family: "Liberation Mono", monospace; background: transparent }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;tr&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+&lt;title&gt;Boomerang ve Aborjin Radyo&lt;/title&gt;
+
+&lt;meta property=&quot;og:title&quot; content=&quot;Boomerang &amp; Aborjin Radyo&quot;&gt;
+&lt;meta property=&quot;og:description&quot; content=&quot;Harika bir radyo buldum! Mutlaka dinlemelisin!&quot;&gt;
+&lt;meta property=&quot;og:image&quot; content=&quot;https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&amp;w=2070&quot;&gt;
+&lt;meta property=&quot;og:url&quot; content=&quot;https://www.boomerangveaborjin.com&quot;&gt;
+&lt;meta name=&quot;twitter:card&quot; content=&quot;summary_large_image&quot;&gt;
+
+&lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css&quot;&gt;
+&lt;style&gt;
+  :root {
+    --bg-image: url('https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&amp;w=2070&amp;auto=format&amp;fit=crop');
+  }
+
+  body {
+    margin: 0; font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)), var(--bg-image);
+    background-size: cover; background-position: center; background-attachment: fixed;
+    color: white; display: flex; justify-content: center; align-items: center; height: 100vh; flex-direction: column;
+  }
+
+  .player-box {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), var(--bg-image);
+    background-size: cover; background-position: center;
+    padding: 35px; border-radius: 45px; box-shadow: 0 25px 60px rgba(0,0,0,1);
+    text-align: center; width: 85%; max-width: 400px; border: 1px solid rgba(255, 255, 255, 0.15); backdrop-filter: blur(10px);
+  }
+
+  .auto-play-warning {
+    background: #ffcc00; color: #000; padding: 12px; border-radius: 12px; font-weight: bold;
+    font-size: 0.85em; margin-bottom: 25px; display: block; animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+
+  .play-button {
+    width: 95px; height: 95px; border-radius: 50%; background: linear-gradient(145deg, #ffcc00, #ffaa00);
+    border: none; cursor: pointer; font-size: 2.8em; color: #000; transition: 0.3s;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+
+  .play-button:hover { transform: scale(1.15); box-shadow: 0 0 40px rgba(255, 204, 0, 0.6); }
+
+  .wave { height: 45px; display: flex; justify-content: center; align-items: center; gap: 7px; margin: 25px 0; }
+  .wave div { width: 6px; height: 15px; background: #ffcc00; border-radius: 3px; animation: bounce 1s infinite ease-in-out; }
+  @keyframes bounce { 0%, 100% { height: 15px; } 50% { height: 45px; } }
+  .wave div:nth-child(2) { animation-delay: 0.1s; }
+  .wave div:nth-child(3) { animation-delay: 0.2s; }
+  .wave div:nth-child(4) { animation-delay: 0.3s; }
+  .wave div:nth-child(5) { animation-delay: 0.4s; }
+
+  #suggest { color: #ffcc00; font-weight: bold; font-size: 1.3em; margin-top: 15px; display: block; text-transform: uppercase; }
+
+  .share-buttons { margin-top: 30px; display: flex; justify-content: center; gap: 15px; }
+  .share-buttons a {
+    width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;
+    border-radius: 50%; color: white; text-decoration: none; font-size: 1.5em; transition: 0.3s;
+  }
+
+  .whatsapp { background: #25D366; } .facebook { background: #1877F2; } .twitter { background: #000; } .instagram { background: #E1306C; }
+  .share-buttons a:hover { transform: translateY(-7px); }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;h1 style=&quot;margin-bottom:20px; text-shadow: 0 5px 19px #000;&quot;&gt;BOOMERANG&amp;ABORJİN&lt;/h1&gt;
+
+&lt;div class=&quot;player-box&quot;&gt;
+  &lt;div class=&quot;auto-play-warning&quot;&gt;
+    ⚠️ Player Otomatik Çalmazsa Play Tuşuna Tıklayın!
+  &lt;/div&gt;
+
+  &lt;audio id=&quot;radio-stream&quot;&gt;
+    &lt;source src=&quot;https://radyoserver1.okeylisans.com:9440/stream&quot; type=&quot;audio/mpeg&quot;&gt;
+  &lt;/audio&gt;
+
+  &lt;button class=&quot;play-button&quot; id=&quot;play-btn&quot;&gt;&lt;i class=&quot;fas fa-play&quot; id=&quot;btn-icon&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+
+  &lt;div class=&quot;wave&quot;&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;message&quot;&gt;
+    &lt;p&gt;&lt;a href=&quot;https://wa.me/905354363816?text=Harika%20radyo!%20Bir%20istek%20göndermek%20istiyorum.&quot; target=&quot;_blank&quot; style=&quot;color: #25D366; text-decoration: none; font-weight: bold; font-size: 1.2em;&quot;&gt;&lt;i class=&quot;fab fa-whatsapp&quot;&gt;&lt;/i&gt; İSTEK HATTI&lt;/a&gt;&lt;/p&gt;
+    &lt;span id=&quot;suggest&quot;&gt;BİZİ ÖNERİN!&lt;/span&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;share-buttons&quot;&gt;
+    &lt;a href=&quot;https://api.whatsapp.com/send?text=Harika%20bir%20radyo%20buldum!%20Mutlaka%20dinle:%20https://www.boomerangveaborjin.com&quot; target=&quot;_blank&quot; class=&quot;whatsapp&quot;&gt;&lt;i class=&quot;fab fa-whatsapp&quot;&gt;&lt;/i&gt;&lt;/a&gt;
+    &lt;a href=&quot;https://www.facebook.com/sharer/sharer.php?u=https://www.boomerangveaborjin.com&quot; target=&quot;_blank&quot; class=&quot;facebook&quot;&gt;&lt;i class=&quot;fab fa-facebook-f&quot;&gt;&lt;/i&gt;&lt;/a&gt;
+    &lt;a href=&quot;https://twitter.com/intent/tweet?text=Harika%20bir%20radyo%20buldum!%20Mutlaka%20dinle!&amp;url=https://www.boomerangveaborjin.com&quot; target=&quot;_blank&quot; class=&quot;twitter&quot;&gt;&lt;i class=&quot;fab fa-x-twitter&quot;&gt;&lt;/i&gt;&lt;/a&gt;
+    &lt;a href=&quot;https://www.instagram.com&quot; target=&quot;_blank&quot; class=&quot;instagram&quot;&gt;&lt;i class=&quot;fab fa-instagram&quot;&gt;&lt;/i&gt;&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+  const audio = document.getElementById('radio-stream');
+  const playBtn = document.getElementById('play-btn');
+  const icon = document.getElementById('btn-icon');
+
+  playBtn.addEventListener('click', () =&gt; {
+    if (audio.paused) {
+      audio.play().then(() =&gt; icon.className = 'fas fa-pause').catch(e =&gt; console.log(e));
+    } else {
+      audio.pause(); icon.className = 'fas fa-play';
+    }
+  });
+&lt;/script&gt;
+
+&lt;/body&gt;
+
+&lt;/html&gt;</pre>
+</body>
+</html>
